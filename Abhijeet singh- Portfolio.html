@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhijeet singh- Portfolio</title>
+    
+</head>
+<body>
+
+    <h1>Abhijeet Singh</h1>
+    <ul>
+        <li><a href="http://127.0.0.1:5500/about.html">about</a></li>
+        
+        <li><a href="http://127.0.0.1:5500/contact.html">contact</a></li>
+    </ul>
+
+    <h2>Welcome to My Portfolio</h2>
+    <img src="./Abhijeet singh- Portfolio_files/51k0xokQEmL.jpg" width="80px" height="110px" <hr="">
+
+    <p>Hello! I am a web developer student.This my personal portfolio website.
+    </p><p>I am passionate about learning web development and building creative projects.</p>
+    
+    <h2>My Projects</h2>
+    <ul>
+        <li><strong>Portfolio Website:</strong> A personal one-page website to showcase your bio, skills, and contact details.</li>
+        <li><strong>Medium Clone:</strong> A simple blog layout that looks like Medium, built only with HTML structure and CSS styling.</li>
+        <li><strong>Birthday Card:</strong> A creative greeting card webpage designed with HTML structure and CSS styling.</li>
+        <li><strong>User Form:</strong> A form webpage with fields like name, email, and message for practicing form handling.</li>
+    </ul>
+  
+    <h3>Technical Skills</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Skill</th>
+                <th>Level</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>HTML</td>
+                <td>Beginner</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Beginner</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Learning</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Contact Me</h2>
+    <form action="http://127.0.0.1:5500/index.html#" method="POST">
+        <div class="form-group">
+            <label for="name">Name: </label>
+            <input type="text" id="name" placeholder="Abhijeet Singh">
+        </div>
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="abhijeetsingh24042008@gmail.com">
+        </div>
+        <div class="form-group-textarea">
+            <label for="message">Message:</label>
+            <textarea id="message" placeholder="contact  me only from 10 a.m. to 2 p.m."></textarea>
+        </div>
+        <div class="submit-container">
+            <button type="submit">Send</button>
+        </div>
+    </form>
+
+    <hr>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
